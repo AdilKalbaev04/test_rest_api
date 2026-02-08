@@ -13,7 +13,7 @@
     "format:check": "prettier --check ."
   },
   "keywords": [],
-  "author": "Bvivg",
+  "author": "Adil",
   "license": "ISC",
   "description": "",
   "dependencies": {
